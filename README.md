@@ -2,7 +2,7 @@
 
 # Mohit Rawat
 
-**AI/ML & Backend Engineer building local-first AI applications, agentic workflows, and fine-tuning pipelines.**
+**AI Systems & Backend Engineer — adversarial AI security, multi-agent orchestration, and custom model fine-tuning.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-MohitRawat017-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MohitRawat017)
 
@@ -12,7 +12,9 @@
 
 ## Introduction
 
-I build end-to-end AI systems and web backends — from multi-agent orchestration and RAG pipelines to open-weight model fine-tuning and local-first applications. Based at **IIIT Una, Himachal Pradesh**, I am open to **AI/ML and backend engineering** roles and open-source collaboration.
+I engineer agentic AI systems, adversarial evaluation tooling, and low-latency ML/backend infrastructure. Currently building **[AgentShield](https://github.com/MohitRawat017/AgentShield)** — an automated red-teaming and security verification platform for LLMs and tool-using agents.
+
+Based at **IIIT Una, Himachal Pradesh** · Open to **AI Systems and Backend Engineering** roles and open-source collaboration.
 
 ## Open-source contributions
 
@@ -24,28 +26,35 @@ I build end-to-end AI systems and web backends — from multi-agent orchestratio
 
 ---
 
-## Featured projects
+## Ongoing flagship — AgentShield
 
-| Project | What it does | Stack |
-|---|---|---|
-| [Tsuzi](https://github.com/MohitRawat017/ASSISTANT) | Local-first desktop AI assistant with SQLite memory, Kokoro TTS, Telegram interface, Google Workspace tools, and Windows UI automation. | Python · LangGraph · Ollama · Kokoro TTS |
-| [NovelLabs](https://github.com/MohitRawat017/NovelLabs) · [live](https://novel-labs.vercel.app) | Local-first web novel reader and audiobook studio with Kokoro and Qwen3 TTS synthesis and synchronized karaoke highlighting. | FastAPI · React · SQLite · Kokoro TTS |
-| [SentinelX](https://github.com/MohitRawat017/SentinalX) · [live](https://sentinal-x-puce.vercel.app) | Algorand security layer featuring Pera Wallet sign-in, rule-based risk scoring, GuardLayer DLP, and Merkle audit trails on TestNet. | FastAPI · React · PyTeal · Algorand |
-| [ScoutIII](https://github.com/MohitRawat017/ScoutIII) | Grounded Amazon market research agent streaming live SSE reports with comparison tables, charts, and review analysis. | LangGraph · Gemini · SerpApi · Next.js |
-| [Fine-Tuning](https://github.com/MohitRawat017/Fine-Tuning) | Seven open-weight fine-tuning projects for a voice-assistant pipeline covering Whisper, DistilBERT, MiniLM, FunctionGemma, Llama 3.2, Qwen, and BGE. | PyTorch · PEFT · Unsloth · Transformers |
-| [Auto-PluginS](https://github.com/MohitRawat017/Auto-PluginS) | PluAgent: five-phase LLM pipeline that discovers, specifies, generates, validates, and packages Figma plugins. | Python · Groq · NVIDIA NIM · Apify |
+**[AgentShield](https://github.com/MohitRawat017/AgentShield)** — *Automated adversarial red-teaming & agent security platform (active development)*
 
-**Additional engineering projects:** [MEDI](https://github.com/MohitRawat017/MEDI) (FastAPI prescription OCR, live drug grounding via RxNorm/DailyMed/OpenFDA, and Pinecone RAG) · [Extension](https://github.com/MohitRawat017/Extension) (Chrome MV3 tab recorder streaming WebM multipart uploads through FastAPI to MinIO)
+- **Closed-loop LangGraph arena:** Orchestrates attacker, target, judge, defender, and verifier roles across multi-round attack/defense campaigns.
+- **RAG-backed threat corpus & instrumentation:** Retrieves across 165 PyRIT attack records via ChromaDB and captures tool calls, memory access, and semantic divergence.
+- **Hardened inference & API boundary:** Supports Gemini, OpenAI-compatible endpoints, OpenRouter, and Vertex AI Llama MaaS behind an SSE-streaming FastAPI runtime with bearer auth, per-IP rate limiting, and stream-boundary secret redaction.
 
 ---
 
-## Tech stack
+## Pinned systems & ML work
+
+| Project | Architecture & capabilities | Stack |
+|---|---|---|
+| [Tsuzi](https://github.com/MohitRawat017/ASSISTANT) | Autonomous desktop AI agent platform with stateful LangGraph execution, SQLite checkpoint persistence, Kokoro-82M neural TTS, Telegram & Google Workspace tools, and Windows UI automation. | Python · LangGraph · Ollama · Kokoro TTS |
+| [NovelLabs](https://github.com/MohitRawat017/NovelLabs) · [live](https://novel-labs.vercel.app) | Full-stack neural audiobook synthesis and reading engine built with FastAPI, React, Kokoro and Qwen3 TTS voice cloning, SQLite chunk timing, and synchronized audio highlighting. | FastAPI · React · SQLite · Kokoro TTS |
+| [SentinelX](https://github.com/MohitRawat017/SentinalX) · [live](https://sentinal-x-puce.vercel.app) | Adaptive Web3 security platform on Algorand combining Pera Wallet Ed25519 sign-in, weighted risk scoring, dual-layer GuardLayer DLP, and Merkle-batched PyTeal TestNet audit trails. | FastAPI · React · PyTeal · Algorand |
+| [ScoutIII](https://github.com/MohitRawat017/ScoutIII) | Real-time Amazon competitive intelligence agent on LangGraph, Gemini, SerpApi, and Next.js streaming SSE reports with pricing analytics, comparison tables, and review synthesis. | LangGraph · Gemini · SerpApi · Next.js |
+| [Fine-Tuning](https://github.com/MohitRawat017/Fine-Tuning) | Multi-stage open-weight training suite spanning Whisper ASR, DistilBERT, MiniLM-L6, FunctionGemma LoRA, Llama 3.2 3B (Unsloth 4-bit), Qwen 2.5, and BGE contrastive retrieval. | PyTorch · PEFT · Unsloth · Transformers |
+| [Auto-PluginS](https://github.com/MohitRawat017/Auto-PluginS) | Five-phase autonomous codegen pipeline (PluAgent) covering market discovery, LLM scoring, PRD synthesis, AST-validated Figma plugin generation, and release packaging. | Python · Groq · NVIDIA NIM · Apify |
+
+---
+
+## Core stack
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
